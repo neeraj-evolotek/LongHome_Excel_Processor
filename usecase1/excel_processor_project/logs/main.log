@@ -1,0 +1,238 @@
+2025-10-28 19:08:05,071 | main | INFO | === Excel Processing Pipeline Started ===
+2025-10-28 19:08:23,280 | main | INFO | Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-28 19:08:23,455 | main | INFO | Loaded files successfully with shapes: (8, 11), (23, 9)
+2025-10-28 19:08:23,456 | main | INFO | === Excel Processing Pipeline Finished ===
+2025-10-28 22:22:45,048 | main | INFO | === Excel Processing Pipeline Started ===
+2025-10-28 22:22:50,959 | main | INFO | Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-28 22:22:51,255 | main | INFO | Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-28 22:22:51,274 | main | INFO | === Excel Processing Pipeline Finished ===
+2025-10-28 22:23:07,166 | main | INFO | === Excel Processing Pipeline Started ===
+2025-10-28 22:23:11,346 | main | ERROR | Error in main: You must select exactly two Excel files.
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\main.py", line 13, in main
+    file1, file2 = select_excel_files()
+                   ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\utils\file_selector.py", line 22, in select_excel_files
+    raise FileNotFoundError("You must select exactly two Excel files.")
+FileNotFoundError: You must select exactly two Excel files.
+2025-10-28 22:23:11,351 | main | INFO | === Excel Processing Pipeline Finished ===
+2025-10-28 22:56:19,645 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-28 22:56:26,002 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-28 22:56:26,142 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-28 22:56:26,169 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-28 22:59:46,216 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-28 22:59:51,817 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-28 22:59:51,961 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-28 22:59:51,985 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:13:46,760 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:13:53,326 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:13:53,531 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:13:53,563 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:27:33,800 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:27:46,944 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:27:47,080 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:27:47,106 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:30:41,684 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:30:47,065 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:30:47,215 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:30:47,232 - main - ERROR - Error in main: [Errno 13] Permission denied: 'data/output\\merged_output.xlsx'
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\main.py", line 29, in main
+    merged_df = merge_dataframes(df1, df2)
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\usecase_A\merge_action.py", line 50, in merge_dataframes
+    merged_df.to_excel(output_path, index=False)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 2439, in to_excel
+    formatter.write(
+    ~~~~~~~~~~~~~~~^
+        excel_writer,
+        ^^^^^^^^^^^^^
+    ...<6 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\formats\excel.py", line 943, in write
+    writer = ExcelWriter(
+        writer,
+    ...<2 lines>...
+        engine_kwargs=engine_kwargs,
+    )
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 61, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<3 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_base.py", line 1246, in __init__
+    self._handles = get_handle(
+                    ~~~~~~~~~~^
+        path, mode, storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'data/output\\merged_output.xlsx'
+2025-10-29 11:30:47,242 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:30:59,695 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:31:04,205 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:31:04,347 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:31:04,370 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:43:24,794 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:43:29,957 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:43:30,104 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:43:30,112 - main - ERROR - Error in main: No module named 'xlsxwriter'
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\main.py", line 29, in main
+    merged_df = merge_dataframes(df1, df2)
+  File "D:\Evolotek\LongHome\excel_processor_project\excel_processor_modules\usecase_A\merge_action.py", line 49, in merge_dataframes
+    with pd.ExcelWriter(output_path, engine="xlsxwriter") as writer:
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\excel\_xlsxwriter.py", line 197, in __init__
+    from xlsxwriter import Workbook
+ModuleNotFoundError: No module named 'xlsxwriter'
+2025-10-29 11:43:30,121 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 11:45:17,549 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 11:45:21,900 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 11:45:22,044 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 11:45:22,101 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 12:55:33,621 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 12:55:40,722 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 12:55:40,960 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 12:55:41,051 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 19:14:30,278 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 19:14:51,771 - main - ERROR - Error in main: too many values to unpack (expected 2)
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\main.py", line 15, in main
+    file1, file2 = select_excel_files()
+    ^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+2025-10-29 19:14:51,773 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 19:15:42,393 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 19:15:58,853 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+2025-10-29 19:15:59,059 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10)
+2025-10-29 19:15:59,148 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 19:17:44,350 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 19:17:59,593 - main - ERROR - Error in main: can't invoke "destroy" command: application has been destroyed
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\main.py", line 15, in main
+    file1, file2, employee_status = select_excel_files()
+                                    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\utils\file_selector.py", line 66, in select_excel_files
+    root.destroy()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 2509, in destroy
+    self.tk.call('destroy', self._w)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "destroy" command: application has been destroyed
+2025-10-29 19:17:59,602 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 19:48:24,049 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 19:48:42,076 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 19:48:42,234 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 19:48:42,296 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:18:15,415 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:18:44,044 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:18:44,207 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:18:44,214 - main - ERROR - Error in main: merge_dataframes() missing 1 required positional argument: 'employee_df'
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\main.py", line 33, in main
+    merged_df = merge_dataframes(df1, df2)
+TypeError: merge_dataframes() missing 1 required positional argument: 'employee_df'
+2025-10-29 20:18:44,215 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:24:00,410 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:24:15,234 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:24:15,391 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:24:15,458 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:27:04,869 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:27:19,542 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:27:19,706 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:27:19,722 - main - ERROR - Error in main: 'Full Name_emp'
+Traceback (most recent call last):
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Full Name_emp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\main.py", line 33, in main
+    merge_dataframes(df1, df2, emp_status_df)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Evolotek\LongHome\usecase1\excel_processor_project\excel_processor_modules\usecase_A\merge_action.py", line 70, in merge_dataframes
+    merged_df["Name"] = merged_df["Full Name_emp"].fillna("")
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\NIRAJ\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Full Name_emp'
+2025-10-29 20:27:19,728 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:30:56,534 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:31:11,451 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:31:11,604 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:31:11,666 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:33:27,214 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:33:40,655 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:33:40,811 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:33:40,876 - main - INFO - === Excel Processing Pipeline Finished ===
+2025-10-29 20:50:24,308 - main - INFO - === Excel Processing Pipeline Started ===
+2025-10-29 20:50:38,155 - main - INFO - Files selected:
+ 1) D:/Evolotek/LongHome/excels/Task1_type1.xlsx
+ 2) D:/Evolotek/LongHome/excels/Task1_type2.xlsx
+ 3) D:/Evolotek/LongHome/excels/employee_status_list.xlsx
+2025-10-29 20:50:38,313 - main - INFO - Loaded files successfully with shapes: (8, 11), (23, 10), (31, 3)
+2025-10-29 20:50:38,382 - main - INFO - === Excel Processing Pipeline Finished ===

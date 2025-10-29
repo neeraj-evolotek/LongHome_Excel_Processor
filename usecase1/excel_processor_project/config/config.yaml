@@ -1,0 +1,51 @@
+# ===========================================
+# Excel Processing Configuration
+# ===========================================
+
+paths:
+  input_dir: "data/input"
+  output_dir: "data/output"
+  temp_dir: "data/temp"
+  log_file: "logs/pipeline.log"
+
+# ===========================================
+# File Processing Parameters
+# ===========================================
+
+files:
+  allow_user_selection: true        # if true → open file picker
+  expected_extensions: [".xlsx", ".xls"]
+
+# ===========================================
+# Precheck Settings
+# ===========================================
+checks:
+  duplicate_columns: ["EmployeeID", "Email"]
+  required_columns: ["EmployeeID", "Name", "Email"]
+  case_insensitive: true
+  trim_whitespace: true
+  report_duplicates: true
+
+# ===========================================
+# Merge Settings
+# ===========================================
+merge:
+  key_columns: ["EmployeeID"]
+  how: "outer"                      # inner / left / right / outer
+  prefer: "file1"                   # conflict resolution rule
+
+# ===========================================
+# Split Settings
+# ===========================================
+split:
+  method: "by_column"
+  column: "Department"
+  save_each: true
+
+# ===========================================
+# Logging
+# ===========================================
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(levelname)s - %(message)s"
+  datefmt: "%Y-%m-%d %H:%M:%S"
