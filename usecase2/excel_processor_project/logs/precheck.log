@@ -1,0 +1,156 @@
+2025-10-30 14:34:04,288 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 14:34:04,289 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 14:35:42,216 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 14:35:42,217 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 14:35:42,225 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 14:35:42,230 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 14:35:42,238 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 14:35:42,238 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 14:35:42,238 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 14:35:42,238 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 14:35:42,238 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 14:35:42,239 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 14:35:42,239 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 14:35:42,239 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 17:53:56,973 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 17:53:56,974 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 17:53:56,980 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 17:53:56,980 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 17:53:56,982 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 17:53:56,982 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 17:53:56,982 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 17:53:56,982 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 17:53:56,982 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 17:53:56,982 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 17:53:56,983 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 17:53:56,983 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 17:58:24,864 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 17:58:24,865 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 17:58:24,871 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 17:58:24,871 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 17:58:24,873 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 17:58:24,874 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 17:58:24,874 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 17:58:24,874 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 17:58:24,874 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 17:58:24,874 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 17:58:24,875 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 17:58:24,875 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 17:59:08,990 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 17:59:08,990 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 17:59:08,996 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 17:59:08,996 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 17:59:08,998 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 17:59:08,998 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 17:59:08,998 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 17:59:08,998 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 17:59:08,998 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 17:59:08,998 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 17:59:08,999 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 17:59:09,001 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:01:31,401 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:01:31,402 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:01:31,408 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:01:31,408 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:01:31,410 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:01:31,410 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:01:31,410 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:01:31,410 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:01:31,410 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:01:31,410 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:01:31,411 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:01:31,411 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:09:13,529 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:09:13,529 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:09:13,536 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:09:13,536 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:09:13,538 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:09:13,538 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:09:13,538 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:09:13,539 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:09:13,539 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:09:13,539 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:09:13,540 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:09:13,540 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:22:45,566 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:22:45,567 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:22:45,574 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:22:45,574 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:22:45,578 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:22:45,580 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:22:45,580 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:22:45,581 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:22:45,581 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:22:45,581 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:22:45,582 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:22:45,582 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:24:09,030 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:24:09,031 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:24:09,038 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:24:09,038 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:24:09,040 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:24:09,040 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:24:09,040 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:24:09,041 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:24:09,041 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:24:09,041 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:24:09,042 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:24:09,042 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:30:22,958 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:30:22,958 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:30:22,966 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:30:22,967 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:30:22,969 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:30:22,969 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:30:22,969 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:30:22,969 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:30:22,970 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:30:22,970 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:30:22,971 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:30:22,974 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:32:27,387 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:32:27,388 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:32:27,395 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:32:27,395 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:32:27,401 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:32:27,401 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:32:27,402 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:32:27,402 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:32:27,402 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:32:27,402 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:32:27,404 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:32:27,404 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
+2025-10-30 18:37:01,237 - precheck - INFO - --- Running prechecks for Task2_type1.xlsx (File Type 1) ---
+2025-10-30 18:37:01,237 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/Task2_type1.xlsx (0.01 MB)
+2025-10-30 18:37:01,244 - precheck - INFO - ✅ Header check passed for File Type 1 (sheet 'Current', row 2)
+2025-10-30 18:37:01,244 - precheck - INFO - ✅ No duplicate column names in File Type 1
+2025-10-30 18:37:01,246 - precheck - INFO - ✅ No duplicate rows found in File Type 1
+2025-10-30 18:37:01,246 - precheck - INFO - ✅ All prechecks passed for Task2_type1.xlsx
+
+2025-10-30 18:37:01,246 - precheck - INFO - --- Running prechecks for employee_status_list.xlsx (Employee Status) ---
+2025-10-30 18:37:01,246 - precheck - INFO - ✅ File size OK: D:/Evolotek/LongHome_Excel_Processor/excels/employee_status_list.xlsx (0.01 MB)
+2025-10-30 18:37:01,247 - precheck - INFO - ✅ Header check passed for Employee Status file
+2025-10-30 18:37:01,247 - precheck - INFO - ✅ No duplicate column names in Employee Status
+2025-10-30 18:37:01,247 - precheck - INFO - ✅ No duplicate rows found in Employee Status
+2025-10-30 18:37:01,248 - precheck - INFO - ✅ All prechecks passed for employee_status_list.xlsx
+
