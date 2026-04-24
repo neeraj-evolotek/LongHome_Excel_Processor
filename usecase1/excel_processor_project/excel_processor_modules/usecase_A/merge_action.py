@@ -1,9 +1,26 @@
+# file name : excel_processor_modules\usecase_A\merge_action.py
+
 import pandas as pd
 import os
 import string
 from excel_processor_modules.utils.log_utils import get_logger
 
 logger = get_logger("merge_action")
+
+OUTPUT_FILE_NAME = "Call Center Bonus.xlsx"
+
+
+def get_output_dir() -> str:
+    """
+    Returns a writable output directory in the user's Documents folder.
+    This avoids permission issues when running from Program Files.
+
+    Returns:
+        str: Path to Documents/CCBonusProcessor/output/
+    """
+    docs = os.path.join(os.path.expanduser("~"), "Documents", "CCBonusProcessor", "output")
+    os.makedirs(docs, exist_ok=True)
+    return docs
 
 
 def normalize_name(name: str) -> set:
@@ -18,30 +35,31 @@ def normalize_name(name: str) -> set:
     return set(cleaned.split())
 
 
-def validate_names_with_employee_status(merged_df: pd.DataFrame, employee_df: pd.DataFrame) -> pd.DataFrame:
+def validate_names_with_employee_census(merged_df: pd.DataFrame, employee_census_df: pd.DataFrame) -> tuple:
     """
-    Cross-check names between merged dataframe and employee status dataframe using Position ID.
+    Cross-check names between merged dataframe and employee census dataframe using Position ID.
     Removes mismatched rows after token-based name comparison.
-    If names match, fills 'Name' and 'Status' columns in merged_df from employee_df.
-    """
-    logger.info("Starting cross-verification of names using employee status file")
+    If names match, fills 'Name' and 'Status' columns in merged_df from employee_census_df.
 
-    # Ensure column name consistency
+    Returns:
+        tuple(pd.DataFrame, int): Cleaned DataFrame and number of rows removed.
+    """
+    logger.info("Starting cross-verification of names using employee census file")
+
     required_cols = ["Position ID", "Full Name", "Position Status"]
     for col in required_cols:
-        if col not in employee_df.columns:
-            raise ValueError(f"❌ Employee status file missing required column: '{col}'")
+        if col not in employee_census_df.columns:
+            raise ValueError(f"Employee census file missing required column: '{col}'")
 
-    # Build lookup dictionaries for quick access
     employee_name_lookup = (
-        employee_df[["Position ID", "Full Name"]]
+        employee_census_df[["Position ID", "Full Name"]]
         .dropna(subset=["Position ID"])
         .set_index("Position ID")["Full Name"]
         .to_dict()
     )
 
     employee_status_lookup = (
-        employee_df[["Position ID", "Position Status"]]
+        employee_census_df[["Position ID", "Position Status"]]
         .dropna(subset=["Position ID"])
         .set_index("Position ID")["Position Status"]
         .to_dict()
@@ -56,12 +74,10 @@ def validate_names_with_employee_status(merged_df: pd.DataFrame, employee_df: pd
         emp_name = employee_name_lookup.get(pos_id)
         emp_name_tokens = normalize_name(emp_name)
 
-        # ✅ If match — fill columns
         if emp_name_tokens and merged_name_tokens == emp_name_tokens:
             merged_df.at[idx, "Name"] = emp_name
             merged_df.at[idx, "Status"] = employee_status_lookup.get(pos_id, "")
         else:
-            # ❌ Otherwise mark as invalid
             invalid_rows.append({
                 "RowIndex": idx,
                 "Position ID": pos_id,
@@ -69,48 +85,59 @@ def validate_names_with_employee_status(merged_df: pd.DataFrame, employee_df: pd
                 "Employee Name": emp_name
             })
 
-    # Remove invalid rows if any
+    rows_removed = len(invalid_rows)
+
     if invalid_rows:
-        logger.warning(f"⚠️ {len(invalid_rows)} mismatched name(s) found — removing invalid rows.")
+        logger.warning(f"{rows_removed} mismatched name(s) found - removing invalid rows.")
         for r in invalid_rows:
             logger.warning(
-                f"❌ Mismatch | PositionID: {r['Position ID']} | "
+                f"Mismatch | PositionID: {r['Position ID']} | "
                 f"MergedName: '{r['Merged Name']}' | EmployeeName: '{r['Employee Name']}'"
             )
-
         merged_df = merged_df.drop(index=[r["RowIndex"] for r in invalid_rows])
     else:
-        logger.info("✅ All names validated successfully — no mismatches found.")
+        logger.info("All names validated successfully - no mismatches found.")
 
-    return merged_df
+    return merged_df, rows_removed
 
 
-def merge_dataframes(df1: pd.DataFrame, df2: pd.DataFrame, employee_df: pd.DataFrame, output_dir="data/output") -> pd.DataFrame:
+def merge_dataframes(combined_input_df: pd.DataFrame, employee_census_df: pd.DataFrame, output_dir: str = None) -> tuple:
+    """
+    Merge the combined input DataFrame with employee census data and write to Excel.
+
+    Args:
+        combined_input_df (pd.DataFrame): Combined DataFrame from all input files.
+        employee_census_df (pd.DataFrame): Employee census DataFrame.
+        output_dir (str): Directory to save the output file. Defaults to user Documents.
+    Returns:
+        tuple(pd.DataFrame, str, int):
+            - Final merged DataFrame.
+            - Absolute path to the saved output file.
+            - Number of rows removed due to name mismatches.
+    """
     try:
-        logger.info("Starting merge process for the two DataFrames")
+        logger.info("Starting merge process")
 
-        # Combine both DataFrames
-        combined_df = pd.concat([df1, df2], ignore_index=True)
+        # Use writable Documents folder by default — avoids Program Files permission issues
+        if output_dir is None:
+            output_dir = get_output_dir()
 
-        # Ensure columns preserve formatting
-        combined_df["Company Code"] = combined_df["Company Code"].astype(str)
-        combined_df["File Number"] = combined_df["File Number"].astype(str)
+        combined_input_df["Company Code"] = combined_input_df["Company Code"].astype(str)
+        combined_input_df["File Number"] = combined_input_df["File Number"].astype(str)
 
-        # Build merged dataframe
         merged_df = pd.DataFrame({
-            "Resource Name": combined_df["Full Name"].astype(str),
+            "Resource Name": combined_input_df["Full Name"].astype(str),
             "Name": "",
-            "Position ID": combined_df["Company Code"] + combined_df["File Number"],
+            "Position ID": combined_input_df["Company Code"] + combined_input_df["File Number"],
             "Status": "",
-            "Co Code": combined_df["Company Code"],
-            "File Number": combined_df["File Number"],
+            "Co Code": combined_input_df["Company Code"],
+            "File Number": combined_input_df["File Number"],
             "Location": "CORPO",
             "Department": "CONCEN",
             "Item": "0000",
             "Sales Number": "0000000"
         })
 
-        # Add new column renamed as "Temp Cost Number"
         merged_df["Temp Cost Number"] = (
             merged_df["Location"] + "-" +
             merged_df["Department"] + "-" +
@@ -118,49 +145,44 @@ def merge_dataframes(df1: pd.DataFrame, df2: pd.DataFrame, employee_df: pd.DataF
             merged_df["Sales Number"]
         )
 
-        # Add Total column (keep numeric for Excel currency formatting)
-        merged_df["Total"] = combined_df["Total Pay"].astype(float).round(2)
+        merged_df["Total"] = combined_input_df["Total Pay"].astype(float).round(2)
 
-        # ✅ Validate names with employee status sheet
-        merged_df = validate_names_with_employee_status(merged_df, employee_df)
+        # Validate names and get rows removed count
+        merged_df, rows_removed = validate_names_with_employee_census(merged_df, employee_census_df)
 
-        # Ensure output directory exists
-        os.makedirs(output_dir, exist_ok=True)
-        output_path = os.path.join(output_dir, "merged_output.xlsx")
+        output_path = os.path.join(output_dir, OUTPUT_FILE_NAME)
 
-        # Step 1: Create Excel with correct datatypes/formats
         with pd.ExcelWriter(output_path, engine="xlsxwriter") as writer:
             merged_df.to_excel(writer, index=False, sheet_name="MergedData")
 
             workbook = writer.book
             worksheet = writer.sheets["MergedData"]
 
-            # Define Excel formats
-            text_format = workbook.add_format({'num_format': '@'})  # Text
-            currency_format = workbook.add_format({'num_format': '$#,##0.00'})  # Currency
+            text_format = workbook.add_format({'num_format': '@'})
+            currency_format = workbook.add_format({'num_format': '$#,##0.00'})
 
-            # Apply formats to specific columns
             col_formats = {
-                "A": text_format,  # Resource Name
-                "B": text_format,  # Name
-                "C": text_format,  # Position ID
-                "D": text_format,  # Status
-                "E": text_format,  # Co Code
-                "F": text_format,  # File Number
-                "G": text_format,  # Location
-                "H": text_format,  # Department
-                "I": text_format,  # Item
-                "J": text_format,  # Sales Number
-                "K": text_format,  # Temp Cost Number
-                "L": currency_format  # Total
+                "A": text_format,
+                "B": text_format,
+                "C": text_format,
+                "D": text_format,
+                "E": text_format,
+                "F": text_format,
+                "G": text_format,
+                "H": text_format,
+                "I": text_format,
+                "J": text_format,
+                "K": text_format,
+                "L": currency_format
             }
 
             for col_letter, fmt in col_formats.items():
                 worksheet.set_column(f"{col_letter}:{col_letter}", 18, fmt)
 
-        logger.info(f"Merged Excel created successfully at: {os.path.abspath(output_path)}")
+        abs_output_path = os.path.abspath(output_path)
+        logger.info(f"Output Excel created successfully at: {abs_output_path}")
 
-        return merged_df
+        return merged_df, abs_output_path, rows_removed
 
     except Exception as e:
         logger.error(f"Error during merge process: {str(e)}")
